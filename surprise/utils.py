@@ -15,7 +15,7 @@ def get_rng(random_state):
     """
     if random_state is None:
         return np.random.mtrand._rand
-    elif isinstance(random_state, (numbers.Integral, np.integer)):
+    elif isinstance(random_state, numbers.Integral):
         return np.random.RandomState(random_state)
     if isinstance(random_state, np.random.RandomState):
         return random_state
